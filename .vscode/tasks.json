@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run ZGEN Form Filler (50 submissions)",
+			"type": "shell",
+			"command": "cd '/Users/anirudhnishtala/Desktop/Arpita'\"'\"'s Forms' && node main.js",
+			"group": "none",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

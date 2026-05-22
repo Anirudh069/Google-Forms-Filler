@@ -1,0 +1,19 @@
+{
+  "name": "zgen-ux-form-filler",
+  "version": "1.0.0",
+  "description": "Automated Google Form submission for UX Testing – ZGEN Platform (authorised testing only)",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dry-run": "node main.js --dry-run",
+    "debug": "node main.js --debug --count=1",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.42.0",
+    "seedrandom": "^3.0.5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
