@@ -1,10 +1,10 @@
-# ZGEN UX Testing – Google Form Auto-Filler
+# UX Testing – Google Form Auto-Filler
 
 > **⚠ Authorised testing only.** This project is designed to submit responses to your own dummy Google Form for legitimate UX testing purposes.
 
 ## Overview
 
-This automation fills and submits 50 realistic responses to a multi-page Google Form used for UX testing of the ZGEN Platform. It generates diverse Indian respondent profiles across three personas and produces varied, research-informed answers.
+This automation fills and submits 50 realistic responses to a multi-page Google Form used for UX testing of the online Platform. It generates diverse Indian respondent profiles across three personas and produces varied, research-informed answers.
 
 ## Project Structure
 
